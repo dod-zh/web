@@ -11,21 +11,30 @@ Whether you are a speaker or a participant, maybe something's missing for you? W
 
 - **First-time speaker?** Mentoring for your first conference talk
 - **Travel assistance?** Help getting to Winterthur
-- **Childcare needs?** Support to attend the conference
+- **Childcare needs?** Babies are welcome – we help with childcare and a place to breastfeed or pump
 - **Accessibility requirements?** Let us know your needs
+- **Sign language interpreter or assistant?** They are welcome – please tell us in advance
 
-Whatever it is, **please do not hesitate to contact us**. We might not have a solution in every case or right away – but you can be sure that we are passionate and eager to find one!
+Whatever it is, **please do not hesitate to contact us** at [organizer@devopsdays.ch](mailto:organizer@devopsdays.ch). We might not have a solution in every case or right away – but you can be sure that we are passionate and eager to find one!
 
-## Accessibility Initiatives
+## What We Do Every Year
 
-Here's what we're already working on:
+- **Affordable tickets**: CHF 250 for two days, including lunch and the evening event
+- **Free tickets** for our community partners Powercoders, GirlsCodeToo and Be Like Grace
+- **Mentoring for first-time speakers** – and we consciously look at diversity when selecting talks
+- **Gender-neutral toilets**
+- **Reserved seating** for people with mobility needs, and quiet chairs if you need a break
+- **Free period products** in the toilets
+- **Photos**: if you don't want to be in pictures, just tell the photographer
+- A visible [Code of Conduct](/about/conduct/) – staff in staff T-shirts are there for you
 
-- **Diversity in Tech** track or dedicated talks at the conference
-- **Gender-neutral toilets** (where feasible with the location)
-- **Accessibility verification** using zugangsmonitor.ch
-- **Reserved seating** for people with mobility issues
+## Accessibility
 
-The [Access Monitor](https://zugangsmonitor.ch) documents the accessibility of cultural institutions for people with visual, mobility or hearing impairments. You can find the [accessibility details for Alte Kaserne Winterthur](https://zugangsmonitor.ch/alte-kaserne-winterthur) on their website.
+The Alte Kaserne Winterthur has a step-free entrance, a lift to all floors and an accessible, gender-neutral toilet. The route from Winterthur station is step-free. Please note that the venue has no hearing loop. All details are on our [location page](/event/location/#accessibility).
+
+## Diversity Charter
+
+DevOpsDays Zurich supports the [Diversity Charter](https://diversitycharter.org/). We want more women and other under-represented groups in the audience and on stage – and we keep working on it every year.
 
 ## Community Partnerships
 

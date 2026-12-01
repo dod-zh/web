@@ -9,6 +9,10 @@ Find answers to common questions about attending, speaking, and sponsoring DevOp
 
 ## Registration & Tickets
 
+### What does a ticket cost?
+
+A ticket costs **CHF 250 for both days**. Lunch and the evening event are included.
+
 ### How do I register and how do I get my ticket?
 
 Registration can be done online through our [ticketing page](/event/tickets/). After purchasing your ticket:
@@ -65,6 +69,42 @@ An **Ignite talk** is a unique presentation format:
 
 It's a challenging but exciting format that keeps the audience engaged! Learn more about [Ignite talks on devopsdays.org](https://devopsdays.org/ignite-talks-format).
 
+## Food & Language
+
+### What about food?
+
+Lunch is included on both days. If you have dietary needs, please let us know.
+
+### What language are the talks in?
+
+All talks are in **English**.
+
+## Accessibility & Inclusion
+
+### Is the venue accessible?
+
+Yes. The Alte Kaserne Winterthur has a **step-free entrance** (short ramp) and a **lift to all floors**. The walk from Winterthur station (about 10 minutes) is step-free. We reserve seats for people with mobility needs, and there are quiet chairs if you need a break. An accessible, gender-neutral toilet is on the lower floor (-1). The bus stop *Winterthur, Technikum* is close by.
+
+More details are on our [location page](/event/location/#accessibility). If you need anything else, write to [organizer@devopsdays.ch](mailto:organizer@devopsdays.ch).
+
+### Can I bring my baby or child?
+
+Yes, babies are welcome. If you need a place to breastfeed or pump, or help with childcare, please [contact us](mailto:organizer@devopsdays.ch) before the event.
+
+### Can I bring a sign language interpreter or an assistant?
+
+Yes, they are welcome. Please let us know in advance. Please note: the venue has **no hearing loop**.
+
+## Photos & Code of Conduct
+
+### Will there be photos and videos?
+
+Yes. A photographer takes pictures, and keynotes, talks and Ignites are recorded. Workshops are not recorded, but the camera may briefly film the workshop rooms. If you don't want to be in any photos or videos, just tell the photographer.
+
+### What if something makes me feel uncomfortable?
+
+Please read our [Code of Conduct](/about/conduct/). At the event, talk to anyone wearing a **staff T-shirt**. You can also write to [organizer@devopsdays.ch](mailto:organizer@devopsdays.ch), during or after the event.
+
 ## Sponsorship
 
 ### I would like to become a sponsor. How do I start?
@@ -96,6 +136,6 @@ The Alte Kaserne is easily accessible:
 
 - **By train**: Winterthur is well-connected to Zurich and other Swiss cities
 - **By tram/bus**: Multiple lines stop near the venue
-- **Walking**: 10-15 minutes from Winterthur main station
+- **Walking**: about 10 minutes from Winterthur main station, step-free
 
 Detailed directions are available on our [location page](/event/location/).
