@@ -7,7 +7,14 @@ All attendees, speakers, sponsors, and volunteers at DevopsDays Zürich are requ
 
 ## The Quick Version
 
-Our conference is dedicated to providing a harassment-free conference experience for everyone, regardless of gender, gender identity and expression, age, sexual orientation, disability, physical appearance, body size, race, ethnicity, religion (or lack thereof), or technology choices. We do not tolerate harassment of conference participants in any form. Sexual language and imagery is not appropriate for any conference venue, including talks, workshops, parties, Twitter, and other online media. Conference participants violating these rules may be sanctioned or expelled from the conference without a refund at the discretion of the conference organizers.
+Our conference is dedicated to providing a harassment-free conference experience for everyone, regardless of gender, gender identity and expression, age, sexual orientation, disability, physical appearance, body size, race, ethnicity, religion (or lack thereof), or technology choices. We do not tolerate harassment of conference participants in any form. Sexual language and imagery is not appropriate for any conference venue, including talks, workshops, parties, social media, and other online media. Conference participants violating these rules may be sanctioned or expelled from the conference without a refund at the discretion of the conference organizers.
+
+## How to Report
+
+If something makes you feel uncomfortable, please tell us:
+
+- **At the event:** talk to anyone wearing a **staff T-shirt**.
+- **By email:** write to **[organizer@devopsdays.ch](mailto:organizer@devopsdays.ch)** – during or after the event.
 
 ## The Less Quick Version
 

@@ -32,6 +32,20 @@ The Alte Kaserne in Winterthur is very well accessible by public transport. We r
 
 Parking is available but not validated. We strongly recommend using public transport instead.
 
+## Accessibility
+
+The Alte Kaserne Winterthur is well accessible:
+
+- **Step-free entrance** (short ramp, about 1 metre). Reception and bistro are on the ground floor.
+- **Lift to all floors** (cabin 150 × 210 cm, door width 150 cm).
+- **Accessible toilet** on the lower floor (-1). It is gender-neutral.
+- **Step-free route** from Winterthur station (about 10 minutes). The bus stop *Winterthur, Technikum* is close by.
+- **Reserved seats** for people with mobility needs, and **quiet chairs** if you need a break.
+- **Sign language interpreters and assistants** are welcome. Please let us know in advance.
+- Please note: the venue has **no hearing loop**.
+
+Need something else to join us? Write to [organizer@devopsdays.ch](mailto:organizer@devopsdays.ch). See also our [Diversity & Inclusion](/about/diversity/) page and the [FAQ](/about/faq/).
+
 ## Venue Map
 
 ![Location Plan](/images/location.webp)
