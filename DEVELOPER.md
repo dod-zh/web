@@ -20,7 +20,7 @@ Visit <http://localhost:1313>
 ### Prerequisites
 
 - Hugo 0.171.0+
-- Node.js 18+
+- Node.js 20+
 - Git
 
 ### Local Setup

@@ -4,9 +4,12 @@
     "features": {
         "ghcr.io/devcontainers/features/git:1": {},
         "ghcr.io/devcontainers/features/go:1": {},
-        "ghcr.io/devcontainers/features/hugo:1": {},
+        "ghcr.io/devcontainers/features/hugo:1": {
+            "version": "0.171.0",
+            "extended": true
+        },
         "ghcr.io/devcontainers/features/node:1": {
-            "version": "18"
+            "version": "22"
         },
         "ghcr.io/devcontainers/features/github-cli:1": {}
     },
