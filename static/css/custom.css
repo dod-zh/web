@@ -5,6 +5,9 @@
     --indigo-dye: #205474;
     --black: #000000;
     --cerulean: #1C80AA;
+    /* Slightly darker than --cerulean so body text links meet WCAG 4.5:1
+       on white and gray-50 (#f9fafb). Decorative / large type can keep --cerulean. */
+    --cerulean-text: #1877A3;
     --rich-black: #0A191B;
     --rich-black-2: #0A1819;
 }
@@ -226,13 +229,23 @@ section.py-8 {
 }
 
 .prose a {
-    color: var(--cerulean);
-    text-decoration: none;
+    color: var(--cerulean-text);
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
 }
 
 .prose a:hover {
     color: var(--indigo-dye);
+}
+
+#mc_embed_signup a {
+    color: var(--cerulean-text);
     text-decoration: underline;
+    text-underline-offset: 0.15em;
+}
+
+#mc_embed_signup a:hover {
+    color: var(--indigo-dye);
 }
 
 .prose blockquote {
@@ -403,7 +416,7 @@ a.bg-white {
     }
 
     .prose a {
-        color: var(--cerulean);
+        color: var(--indigo-dye);
         text-decoration: underline;
     }
 }
@@ -505,14 +518,27 @@ a.bg-white {
     color: var(--indigo-dye);
 }
 
-/* Link styling consistency */
-a:not(.btn-primary):not(.btn-secondary):not(.border-2):not(.bg-white):not(.text-white) {
-    color: var(--cerulean);
+/* Link styling consistency.
+   Scoped to main so header/footer Tailwind color utilities (text-gray-700,
+   text-gray-300) are not overridden. The previous unscoped rule forced
+   --cerulean onto those links and failed WCAG contrast on both white and
+   the dark footer. */
+main a:not(.btn-primary):not(.btn-secondary):not(.border-2):not(.bg-white):not(.text-white) {
+    color: var(--cerulean-text);
     transition: color 0.3s ease;
 }
 
-a:not(.btn-primary):not(.btn-secondary):not(.border-2):not(.bg-white):not(.text-white):hover {
+main a:not(.btn-primary):not(.btn-secondary):not(.border-2):not(.bg-white):not(.text-white):hover {
     color: var(--indigo-dye);
+}
+
+footer a:not(.text-white) {
+    color: #d1d5db;
+}
+
+footer a:not(.text-white):hover,
+footer a:not(.text-white):focus-visible {
+    color: #ffffff;
 }
 
 /* Video embed styling */
@@ -526,13 +552,54 @@ a:not(.btn-primary):not(.btn-secondary):not(.border-2):not(.bg-white):not(.text-
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
 }
 
-.video-container iframe {
+.video-container iframe,
+.video-container .video-facade {
     position: absolute;
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
     border-radius: 0.5rem;
+}
+
+.video-container .video-facade {
+    padding: 0;
+    border: 0;
+    cursor: pointer;
+    background: var(--rich-black);
+}
+
+.video-container .video-facade img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.video-container .video-facade-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 4.5rem;
+    height: 4.5rem;
+    margin: -2.25rem 0 0 -2.25rem;
+    border-radius: 50%;
+    background: rgba(10, 25, 27, 0.72);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+}
+
+.video-container .video-facade:hover .video-facade-play,
+.video-container .video-facade:focus-visible .video-facade-play {
+    background: var(--cerulean);
+}
+
+.video-container .video-facade:focus-visible {
+    outline: 3px solid var(--cerulean-text);
+    outline-offset: 2px;
 }
 
 /* Stats container styling */
@@ -661,35 +728,113 @@ nav[class*="breadcrumb"] span {
     background-color: var(--indigo-dye) !important;
 }
 
-/* Mailchimp Signup Form Styles */
-/* Mailchimp Signup Form */
+/* Mailchimp signup form — styled locally so the embed does not load
+   Mailchimp CSS/JS (those URLs are blocked by the enforced CSP). */
 #mc_embed_signup {
-    background: #fff !important;
-    clear: left !important;
-    font: 14px Helvetica, Arial, sans-serif !important;
-    width: 600px !important;
-    max-width: 100% !important;
+    margin-top: 1.5rem;
+    padding: 1.5rem;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 0.5rem;
+    max-width: 100%;
     box-sizing: border-box;
 }
 
-#mc-embedded-subscribe-form input[type=checkbox] {
-    display: inline !important;
-    width: auto !important;
-    margin-right: 10px !important;
+#mc_embed_signup h3 {
+    margin-top: 0;
+    margin-bottom: 0.75rem;
+    color: var(--indigo-dye);
+    font-size: 1.5rem;
+    font-weight: 700;
 }
 
-#mergeRow-gdpr {
-    margin-top: 20px !important;
+#mc_embed_signup .indicates-required {
+    color: #4b5563;
+    font-size: 0.875rem;
+    margin-bottom: 1rem;
 }
 
-#mergeRow-gdpr fieldset label {
-    font-weight: normal !important;
+#mc_embed_signup .asterisk {
+    color: #b91c1c;
 }
 
-#mc-embedded-subscribe-form .mc_fieldset {
-    border: none !important;
-    min-height: 0px !important;
-    padding-bottom: 0px !important;
+#mc_embed_signup .mc-field-group {
+    margin-bottom: 1rem;
+}
+
+#mc_embed_signup label {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-weight: 600;
+    color: var(--rich-black);
+}
+
+#mc_embed_signup input[type="email"],
+#mc_embed_signup input[type="text"] {
+    width: 100%;
+    max-width: 28rem;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #d1d5db;
+    border-radius: 0.375rem;
+    background: #ffffff;
+    color: var(--rich-black);
+}
+
+#mc_embed_signup input[type="email"]:focus,
+#mc_embed_signup input[type="text"]:focus {
+    outline: 2px solid var(--cerulean-text);
+    outline-offset: 2px;
+    border-color: var(--cerulean-text);
+}
+
+#mc_embed_signup .content__gdpr,
+#mc_embed_signup .content__gdprLegal {
+    color: #374151;
+    font-size: 0.95rem;
+}
+
+#mc_embed_signup fieldset {
+    border: 0;
+    padding: 0;
+    margin: 0 0 0.75rem;
+}
+
+#mc_embed_signup legend {
+    font-weight: 600;
+    color: var(--rich-black);
+    padding: 0;
+    margin-bottom: 0.35rem;
+}
+
+#mc_embed_signup .checkbox.subfield {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 500;
+}
+
+#mc_embed_signup input[type="submit"] {
+    display: inline-block;
+    margin-top: 0.5rem;
+    padding: 0.65rem 1.5rem;
+    border: 0;
+    border-radius: 0.375rem;
+    background: var(--indigo-dye);
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#mc_embed_signup input[type="submit"]:hover {
+    background: var(--rich-black);
+}
+
+#mc_embed_signup .visually-hidden-honeypot {
+    position: absolute;
+    left: -5000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
 }
 /* Keep embeds (e.g. Google Maps) inside the viewport on mobile */
 .prose iframe {
