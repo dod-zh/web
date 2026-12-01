@@ -21,7 +21,7 @@ jobs:
       deployments: write
     
     env:
-      HUGO_VERSION: 0.170.0
+      HUGO_VERSION: 0.171.0
       NODE_VERSION: '22'
     
     steps:
