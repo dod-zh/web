@@ -12,7 +12,7 @@
 
 - **Hugo** 0.171.0+ static site generator
 - **Tailwind CSS** for styling
-- **Node.js 18+** for build tools
+- **Node.js 20+** for build tools
 - **Cloudflare Pages** for hosting
 
 ## Project Structure
