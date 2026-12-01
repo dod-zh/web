@@ -112,12 +112,32 @@
             <h2 class="text-3xl font-bold text-center mb-12">Impressions from DevOpsDays Zurich 2026</h2>
 
             <div class="video-container">
-                <iframe
-                    src="https://player.vimeo.com/video/1195115122?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1"
-                    frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write"
-                    title="DevOpsDays Zurich">
-                </iframe>
+                <button type="button" class="video-facade" id="impressions-video-button"
+                    data-vimeo-src="https://player.vimeo.com/video/1195115122?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1"
+                    aria-label="Play video: DevOpsDays Zurich 2026 Recap">
+                    <img src="/images/impressions-2026.webp" alt="" width="1280" height="720">
+                    <span class="video-facade-play" aria-hidden="true">
+                        <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M8 5v14l11-7z"></path>
+                        </svg>
+                    </span>
+                </button>
             </div>
+            <script>
+                (function () {
+                    var button = document.getElementById('impressions-video-button');
+                    if (!button) return;
+                    button.addEventListener('click', function () {
+                        var iframe = document.createElement('iframe');
+                        iframe.src = button.getAttribute('data-vimeo-src');
+                        iframe.setAttribute('allow', 'autoplay; fullscreen; picture-in-picture; clipboard-write');
+                        iframe.setAttribute('title', 'DevOpsDays Zurich 2026 Recap');
+                        iframe.setAttribute('allowfullscreen', '');
+                        iframe.setAttribute('frameborder', '0');
+                        button.parentNode.replaceChild(iframe, button);
+                    });
+                })();
+            </script>
         </div>
     </div>
 </section>
