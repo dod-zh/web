@@ -80,3 +80,30 @@
 /marc-herren/            /event/speakers/marc-herren/           301
 /marcelo-ancelmo         /event/speakers/marcelo-ancelmo/       301
 /marcelo-ancelmo/        /event/speakers/marcelo-ancelmo/       301
+
+# Additional former Wix URLs (GSC / old speaker slugs). Targets use current
+# Hugo paths with trailing slash. Cover both slash variants. First match wins.
+/data-policy                           /privacy/                                    301
+/data-policy/                          /privacy/                                    301
+/ramon-medranol-lamas                  /event/speakers/ramon-medrano-llamas/        301
+/ramon-medranol-lamas/                 /event/speakers/ramon-medrano-llamas/        301
+/alina-liburkina-oliver-zihler         /event/speakers/alina-liburkina/             301
+/alina-liburkina-oliver-zihler/        /event/speakers/alina-liburkina/             301
+/antonio-alvino-mauro-ferratello       /event/speakers/antonio-alvino/              301
+/antonio-alvino-mauro-ferratello/      /event/speakers/antonio-alvino/              301
+/benjamin-huser-berta-imre-andor       /event/speakers/benjamin-huser-berta/        301
+/benjamin-huser-berta-imre-andor/      /event/speakers/benjamin-huser-berta/        301
+/jonas-alder-iris-hunkeler             /event/speakers/iris-hunkeler/               301
+/jonas-alder-iris-hunkeler/            /event/speakers/iris-hunkeler/               301
+/covid19                               /event/past-events/                          301
+/covid19/                              /event/past-events/                          301
+/copy-of-covid-19                      /event/past-events/                          301
+/copy-of-covid-19/                     /event/past-events/                          301
+/award-ceremony                        /event/past-events/                          301
+/award-ceremony/                       /event/past-events/                          301
+/evening-event                         /event/past-events/                          301
+/evening-event/                        /event/past-events/                          301
+/open-space                            /event/program/                              301
+/open-space/                           /event/program/                              301
+/event-4                               /event/                                      301
+/event-4/                              /event/                                      301
