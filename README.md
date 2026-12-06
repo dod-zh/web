@@ -20,7 +20,7 @@ Visit <http://localhost:1313>
 
 ## 🛠️ Tech Stack
 
-- **Hugo** 0.171.0+ - Static site generator
+- **Hugo** 0.171.1+ - Static site generator
 - **Tailwind CSS** - Styling framework
 - **Node.js** 18+ - Build tools
 - **Cloudflare Pages** - Hosting and preview deployments
