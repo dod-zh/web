@@ -67,10 +67,22 @@
       "website": "https://www.cloudscale.ch/"
     },
     {
+      "name": "Zürcher Kantonalbank",
+      "level": "silver",
+      "logo": "/images/sponsors/zkb.webp",
+      "website": "https://www.zkb.ch/"
+    },
+    {
       "name": "Zuehlke",
       "level": "bronze",
       "logo": "/images/sponsors/zuehlke.webp",
       "website": "https://www.zuehlke.com/"
+    },
+    {
+      "name": "Infiniroot",
+      "level": "bronze",
+      "logo": "/images/sponsors/infiniroot.webp",
+      "website": "https://www.infiniroot.com/"
     }
   ],
   "disabled_sponsors": [
@@ -109,12 +121,6 @@
       "level": "silver",
       "logo": "/images/sponsors/4data.webp",
       "website": "https://4data.ch/"
-    },
-    {
-      "name": "Zürcher Kantonalbank",
-      "level": "silver",
-      "logo": "/images/sponsors/zkb.webp",
-      "website": "https://www.zkb.ch/"
     },
     {
       "name": "Xelon",
@@ -163,12 +169,6 @@
       "level": "bronze",
       "logo": "/images/sponsors/hslu.jpg",
       "website": "https://www.hslu.ch/"
-    },
-    {
-      "name": "Infiniroot",
-      "level": "bronze",
-      "logo": "/images/sponsors/infiniroot.webp",
-      "website": "https://www.infiniroot.com/"
     }
   ]
 }
