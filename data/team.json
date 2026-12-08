@@ -102,12 +102,11 @@
     {
       "name": "Franziska Bühler",
       "role": "Organizer",
-      "bio": "Franziska loves to combine her favorite topics DevOps, IT security and open source software. And that's exactly what she can pursue as an security engineer at SBB! As a former speaker at the DevOpsDays Zurich, organizer of the ModSecurity CRS Meetup Bern and an enthusiastic OWASP member, Franziska also has the opportunity to share her passion with others. When she isn't disassembling highly optimized regexes or automating security, she enjoys spending time with her family.",
+      "bio": "I love DevOps, IT security and open source. I work as a Security Engineer at netnea, specializing in web application firewalls (WAFs) and web security. I'm a developer on the OWASP Core Rule Set (CRS), an OWASP lifetime member and a former speaker at DevOpsDays Zurich. When I'm not disassembling highly optimized regexes or automating security, I spend time with my family.",
       "image": "/images/team/franziska-buehler.webp",
       "email": null,
       "social": {
         "linkedin": "https://www.linkedin.com/in/franziska-buehler-bb037a163/",
-        "x": "https://x.com/bufrasch",
         "github": "https://github.com/franbuehler"
       }
     },
