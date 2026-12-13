@@ -49,7 +49,7 @@ This project is deployed using Cloudflare Pages with Wrangler for both productio
 #### Production Deployment (`.github/workflows/cloudflare-pages.yml`)
 
 - **Triggers**: Push to `main` branch, manual dispatch
-- **Hugo Version**: 0.171.1
+- **Hugo Version**: 0.172.2
 - **Node Version**: 18
 - **Deployment**: Uses `wrangler-action@v3` with `pages deploy` command
 - **Build Process**:
@@ -82,7 +82,7 @@ If you want to use Cloudflare's native builds instead:
 - **Build output directory**: `public`
 - **Root directory**: `/`
 - **Environment variables**:
-  - `HUGO_VERSION`: `0.171.1`
+  - `HUGO_VERSION`: `0.172.2`
   - `NODE_VERSION`: `18`
   - `HUGO_ENV`: `production`
 
@@ -98,7 +98,7 @@ Path redirects live in `static/_redirects` and are copied to the output root. Do
 
 ### Build Failures
 
-1. Check Hugo version matches (`0.171.1`)
+1. Check Hugo version matches (`0.172.2`)
 2. Verify all npm dependencies install correctly
 3. Ensure system fonts are available for banner generation
 
@@ -129,6 +129,7 @@ Key changes:
 - Hugo version updated to 0.170.0 (standard edition; extended/LibSass dropped upstream)
 - Hugo version updated to 0.171.0 (standard edition)
 - Hugo version updated to 0.171.1 (standard edition)
+- Hugo version updated to 0.172.2 (standard edition)
 - Build process now consistent between production and previews
 - PR previews include automatic comment updates
 - Project auto-creation on first deployment
