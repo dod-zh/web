@@ -20,3 +20,15 @@ https://devopsdays-ch.pages.dev/*
 
 https://:version.devopsdays-ch.pages.dev/*
   X-Robots-Tag: noindex
+
+# RSS feeds are served at /feed.xml and for sections (/event/feed.xml,
+# /event/program/feed.xml, /event/speakers/feed.xml, /about/feed.xml). They
+# repeat the listing pages and could be reported by Search Console as
+# "Duplicate without user-selected canonical", as the index.xml feeds on
+# romanoroth.com were. noindex keeps the feeds out of the index; readers and
+# feed clients are not affected. The splat matches every depth. The sitemap is
+# named sitemap.xml, so none of these rules touches it.
+/feed.xml
+  X-Robots-Tag: noindex
+/*/feed.xml
+  X-Robots-Tag: noindex
