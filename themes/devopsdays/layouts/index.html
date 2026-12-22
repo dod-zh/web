@@ -1,8 +1,3 @@
-{{ define "head" }}
-<!-- Tito ticket widget -->
-<script src="https://js.tito.io/v2" async></script>
-{{ end }}
-
 {{ define "main" }}
 <div class="text-white" style="background: linear-gradient(to bottom, var(--cerulean), var(--indigo-dye));">
     <div class="container mx-auto px-4 py-16">
@@ -80,21 +75,6 @@
 </section>
 {{ end }}
 {{ end }}
-
-<!-- Tickets -->
-<section id="tickets" class="py-16 bg-gray-50">
-    <div class="container mx-auto px-4">
-        <div class="max-w-4xl mx-auto text-center">
-            <h2 class="text-3xl font-bold mb-4" style="color: var(--indigo-dye);">Tickets</h2>
-            <p class="text-xl text-gray-600 mb-8">
-                Ticket sales for DevOpsDays Zurich 2027 open on <strong>January 1, 2027</strong>.
-            </p>
-            <div class="text-left">
-                <tito-widget event="dod/dodzh2027"></tito-widget>
-            </div>
-        </div>
-    </div>
-</section>
 
 <!-- Main Content -->
 <section class="py-2">
