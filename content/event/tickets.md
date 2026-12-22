@@ -5,9 +5,11 @@ description: "Get your tickets for DevOpsDays Zurich {YEAR}"
 
 ## Get Your Ticket
 
+Ticket sales for DevOpsDays Zurich 2027 open on **January 1, 2027**.
+
 <div style="width:100%; text-align:left;">
   <script src="https://js.tito.io/v2" async></script>
-  <tito-widget event="dod/dodzh2026"></tito-widget>
+  <tito-widget event="dod/dodzh2027"></tito-widget>
 </div>
 
 ## What's Included
