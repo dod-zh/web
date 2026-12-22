@@ -11,7 +11,7 @@ Find answers to common questions about attending, speaking, and sponsoring DevOp
 
 ### What does a ticket cost?
 
-A ticket costs **CHF 250 for both days**. Lunch and the evening event are included.
+A ticket costs **CHF 250 for both days**. Lunch and our huge 10-year birthday party are included.
 
 ### How do I register and how do I get my ticket?
 

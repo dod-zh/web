@@ -18,7 +18,7 @@ Your ticket provides you with everything you need for an amazing DevOpsDays expe
 
 - **Two-Day Conference Access** - Full access to all talks, workshops, and sessions
 - **Full Catering** - Breakfast, lunch, and refreshments for both days
-- **Evening Event Access** - Join us for networking and socializing
+- **Evening Event Access** - Join us for our huge 10-year birthday party
 - **Conference T-Shirt** - Exclusive DevOpsDays Zurich {{< event-year >}} swag
 
 ### Dietary Options

@@ -19,7 +19,7 @@ Whatever it is, **please do not hesitate to contact us** at [organizer@devopsday
 
 ## What We Do Every Year
 
-- **Affordable tickets**: CHF 250 for two days, including lunch and the evening event
+- **Affordable tickets**: CHF 250 for two days, including lunch and our huge 10-year birthday party
 - **Free tickets** for our community partners Powercoders, GirlsCodeToo and Be Like Grace
 - **Mentoring for first-time speakers** – and we consciously look at diversity when selecting talks
 - **Gender-neutral toilets**
