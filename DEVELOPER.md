@@ -19,7 +19,7 @@ Visit <http://localhost:1313>
 
 ### Prerequisites
 
-- Hugo 0.172.4+
+- Hugo 0.173.0+
 - Node.js 20+
 - Git
 
@@ -363,7 +363,7 @@ npm run build
 # Check Hugo version
 hugo version
 
-# Should be 0.172.4+
+# Should be 0.173.0+
 ```
 
 **Node.js issues:**
