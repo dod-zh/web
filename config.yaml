@@ -19,7 +19,7 @@ params:
   features:
     show_program: false
     show_tickets: true
-    show_cfp: true
+    show_cfp: false
     show_speakers: false
     show_sponsors: true
     show_past_events: false
